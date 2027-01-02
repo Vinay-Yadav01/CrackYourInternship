@@ -392,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2347-best-poker-hand](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2347-best-poker-hand) |
 | [2352-equal-row-and-column-pairs](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2352-equal-row-and-column-pairs) |
+| [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 | [2390-naming-a-company](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2390-naming-a-company) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2392-successful-pairs-of-spells-and-potions) |
 | [2400-minimum-score-after-removals-on-a-tree](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2400-minimum-score-after-removals-on-a-tree) |
@@ -2941,6 +2942,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2305-append-k-integers-with-minimal-sum](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2305-append-k-integers-with-minimal-sum) |
+| [2383-minimum-hours-of-training-to-win-a-competition](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2383-minimum-hours-of-training-to-win-a-competition) |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
 | [2469-longest-subsequence-with-limited-sum](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2469-longest-subsequence-with-limited-sum) |
 | [2487-optimal-partition-of-string](https://github.com/Vinay-Yadav01/CrackYourInternship/tree/master/2487-optimal-partition-of-string) |
